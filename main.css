@@ -21,6 +21,7 @@
 
 body {
     background-color: #315f70;
+    background-image: url("https://www.transparenttextures.com/patterns/black-linen.png");
     color: #f0f0f0;
     font-family: cursive;
     text-align: center;
@@ -64,4 +65,93 @@ button {
 
 #tree.placing .gift {
     pointer-events: none;
+}
+
+#picker {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#picker input {
+    position:absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 86px;
+    height: 86px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: #1f424e;
+    background-color: #7baec0;
+}
+
+#writeBox {
+    width: 400px;
+    text-align: left;
+    border-radius: 25px;
+    border-color: #1f424e;
+    border-width: 5px;
+    background-color: #94b8c5;
+    color: #1f424e;
+}
+
+#nameInput {
+    border-radius: 8px;
+    border-color: #1f424e;
+    height: 25px;
+}
+
+#messageInput {
+    border-radius: 8px;
+    border-color: #1f424e;
+    width: 260px;
+    height: 80px;
+}
+
+#formSubmit {
+    width: 160px;
+}
+
+#noteForm {
+    font-size: 0.8rem;
+}
+
+#nameText {
+    margin-top: 3px;
+    margin-bottom: 3px;
+    font-size: 1.1rem;
+    display: block;
+}
+
+#messageText {
+    margin-top: 3px;
+    margin-bottom: 3px;
+    font-size: 1.1rem;
+    display: block;
+}
+
+#tituloF {
+    margin: 2px 0 1px 0;
+}
+
+#subF {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+#readBox {
+    text-align: left;
+    border-radius: 25px;
+    border-color: #1f424e;
+    border-width: 5px;
+    background-color: #94b8c5;
+    color: #1f424e;
 }
