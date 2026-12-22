@@ -4,7 +4,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>gifting tree!</title>
+        <title>arbol de regalos!</title>
         <link rel="stylesheet" href="main.css">
     </head>
     <body>
@@ -16,5 +16,37 @@
         <p id="hint" hidden> Has click en el arbol donde quieras poner tu mensaje!</p>
         <button id="hangButton">dejame un mensaje!</button>
         <button id="cancelButton" class="outline" hidden> cancelar :[ </button>
+        <dialog id="writeBox">
+            <form id="form">
+                <h2>Enviame un mensaje!</h2>
+
+                <p>Escoge tu regalo:</p>
+                <div id="picker">
+                    <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Regalo 1"></label>
+                    <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Regalo 2"></label>
+                    <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Regalo 3"></label>
+                </div>
+
+                <label for="nameInput">Tu nombre</label>
+                <input id="nameInput" type="text" maxlength="30" required>
+
+                <label for="messageInput">Tu mensaje</label>
+                <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+
+                <p class="note">todos los que entren a la pagina veran tus mensajes!</p>
+
+                <button type="submit">colocar regalo!</button>
+                <button type="button" id="formCancel" class="outline">cancelar</button>
+            </form>
+        </dialog>
+        <dialog id="readBox">
+            <img id="readGift" alt="" width="80">
+            <p id="readMessage"></p>
+            <p id="readName" class="note"></p>
+            <button id="closeButton" class="outline">cerrar</button>
+        </dialog>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+        <script src="script.js"></script>
     </body>
 </html>
